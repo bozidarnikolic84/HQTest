@@ -1,0 +1,36 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Articles" : {
+
+    },
+    "Author: %@" : {
+
+    },
+    "Bookmark" : {
+
+    },
+    "Comments: %lld" : {
+
+    },
+    "Company: %@" : {
+
+    },
+    "Email: %@" : {
+
+    },
+    "Error: %@" : {
+
+    },
+    "Loading Article..." : {
+
+    },
+    "Loading Comments..." : {
+
+    },
+    "Search for a article" : {
+
+    }
+  },
+  "version" : "1.1"
+}
